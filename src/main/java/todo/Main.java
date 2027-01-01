@@ -5,7 +5,6 @@ import java.nio.charset.StandardCharsets;
 import java.time.Clock;
 import java.util.Arrays;
 import todo.cli.Cli;
-import todo.service.Services;
 
 public final class Main {
     public static void main(String[] args) throws IOException {
@@ -14,7 +13,7 @@ public final class Main {
                 ? new InputStreamReader(System.in, StandardCharsets.UTF_8) : console.reader());
         var output = console == null
                 ? new PrintWriter(System.out, true, StandardCharsets.UTF_8) : console.writer();
-        new Cli(Services.create(Clock.systemDefaultZone()), input, output, () -> {
+        new Cli(Bootstrap.create(Clock.systemDefaultZone()), input, output, () -> {
             if (console == null) return input.readLine();
             char[] chars = console.readPassword();
             if (chars == null) return null;

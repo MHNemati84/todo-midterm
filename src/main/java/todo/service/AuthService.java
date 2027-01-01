@@ -1,25 +1,26 @@
 package todo.service;
 
 import todo.model.*;
+import todo.repository.UserRepository;
 
-public final class AuthService {
-    private final Memory db;
+public final class AuthService implements Session {
+    private final UserRepository users;
     private User current;
 
-    AuthService(Memory db) { this.db = db; }
+    public AuthService(UserRepository users) { this.users = users; }
 
     public void register(String name, String raw) {
         requireGuest();
         String key = Rule.trim(name);
         if (key.isEmpty()) throw new Rule("نام کاربری الزامی است.");
-        if (db.users.containsKey(key)) throw new Rule("نام کاربری تکراری است.");
+        if (users.findByName(key).isPresent()) throw new Rule("نام کاربری تکراری است.");
         PasswordHash hash = PasswordHash.create(raw);
-        db.users.put(key, new User(db.nextUser++, key, hash));
+        users.insert(new User(users.nextId(), key, hash));
     }
 
     public void login(String name, String raw) {
         requireGuest();
-        User user = db.users.get(Rule.trim(name));
+        User user = users.findByName(Rule.trim(name)).orElse(null);
         if (user == null || !user.matches(raw))
             throw new Rule("نام کاربری یا رمز عبور نادرست است.");
         current = user;

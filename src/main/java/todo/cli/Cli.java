@@ -42,6 +42,8 @@ public final class Cli {
                 return;
             } catch (NumberFormatException ex) {
                 out.println("عدد معتبر وارد کنید.");
+            } catch (DataAccessException failure) {
+                out.println("خطا در دسترسی به داده‌ها. دوباره تلاش کنید.");
             } catch (Rule ex) {
                 out.println(ex.getMessage());
             }

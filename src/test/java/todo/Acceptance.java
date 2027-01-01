@@ -43,7 +43,7 @@ public final class Acceptance {
 
     public static void main(String[] args) throws IOException {
         TestClock clock = new TestClock();
-        Services services = Services.create(clock);
+        Services services = Bootstrap.create(clock);
         var a = services.auth();
         var l = services.lists();
         var t = services.tasks();
@@ -193,7 +193,7 @@ public final class Acceptance {
                 "6","1","12","3","5","0","");
         var in = new BufferedReader(new StringReader(script));
         var buffer = new StringWriter();
-        new Cli(Services.create(clock),in,new PrintWriter(buffer,true),in::readLine).run();
+        new Cli(Bootstrap.create(clock),in,new PrintWriter(buffer,true),in::readLine).run();
         String output = buffer.toString();
         for (String s : List.of("عدد معتبر","هنوز فهرستی ندارید","این فهرست خالی است",
                 "#1 | کار | متوسط | بدون مهلت | انجام‌نشده","تمرین | متوسط | بدون مهلت | انجام‌شده",
