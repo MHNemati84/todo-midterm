@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="1060" viewBox="0 0 1180 1060"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<circle cx="326" cy="22" r="12" fill="#182e49" stroke="#182e49" stroke-width="2"/>
+<rect x="111.0" y="67" width="430" height="52" fill="#f3f7fd" stroke="#285ba3" stroke-width="1.7" rx="22"/>
+<text x="326" y="100" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Choose task deletion (11)</text>
+<polyline points="326,34 326,67" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<polyline points="326,158 476,207 326,256 176,207 326,158" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="326" y="213" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Signed in?</text>
+<polyline points="476,207 715,207" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="592" y="195" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[no]</text>
+<rect x="715.0" y="181" width="350" height="52" fill="#fff7f4" stroke="#a13938" stroke-width="1.7" rx="22"/>
+<text x="890" y="214" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Request login</text>
+<polyline points="890,233 890,281" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<circle cx="890" cy="297" r="16" fill="white" stroke="#182e49" stroke-width="2"/>
+<circle cx="890" cy="297" r="9" fill="#182e49" stroke="#182e49" stroke-width="2"/>
+<polyline points="326,408 476,457 326,506 176,457 326,408" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="326" y="463" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Exists and owned?</text>
+<polyline points="476,457 715,457" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="592" y="445" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[no]</text>
+<rect x="715.0" y="431" width="350" height="52" fill="#fff7f4" stroke="#a13938" stroke-width="1.7" rx="22"/>
+<text x="890" y="464" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Show “مورد یافت نشد”</text>
+<polyline points="890,483 890,531" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<circle cx="890" cy="547" r="16" fill="white" stroke="#182e49" stroke-width="2"/>
+<circle cx="890" cy="547" r="9" fill="#182e49" stroke="#182e49" stroke-width="2"/>
+<polyline points="326,666 476,715 326,764 176,715 326,666" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="326" y="721" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Confirmed?</text>
+<polyline points="476,715 715,715" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="592" y="703" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[no]</text>
+<rect x="715.0" y="689" width="350" height="52" fill="#fff7f4" stroke="#a13938" stroke-width="1.7" rx="22"/>
+<text x="890" y="722" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Keep task • cancel</text>
+<polyline points="890,741 890,789" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<circle cx="890" cy="805" r="16" fill="white" stroke="#182e49" stroke-width="2"/>
+<circle cx="890" cy="805" r="9" fill="#182e49" stroke="#182e49" stroke-width="2"/>
+<polyline points="326,119 326,158" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<polyline points="326,256 326,303" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="398" y="285" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[yes]</text>
+<rect x="56.0" y="303" width="540" height="52" fill="#f3f7fd" stroke="#285ba3" stroke-width="1.7" rx="22"/>
+<text x="326" y="336" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Read ID and resolve task and parent list</text>
+<polyline points="326,355 326,408" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<polyline points="326,506 326,559" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="398" y="538" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[yes]</text>
+<rect x="56.0" y="559" width="540" height="52" fill="#f3f7fd" stroke="#285ba3" stroke-width="1.7" rx="22"/>
+<text x="326" y="592" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Display task and ask for confirmation</text>
+<polyline points="326,611 326,666" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<polyline points="326,764 326,821" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="398" y="795" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[yes]</text>
+<rect x="51.0" y="821" width="550" height="52" fill="#f3f7fd" stroke="#285ba3" stroke-width="1.7" rx="22"/>
+<text x="326" y="854" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Recheck ownership and delete task</text>
+<polyline points="326,873 326,915" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<rect x="101.0" y="915" width="450" height="52" fill="#f3f7fd" stroke="#285ba3" stroke-width="1.7" rx="22"/>
+<text x="326" y="948" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Display removal receipt</text>
+<polyline points="326,967 326,1010" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<circle cx="326" cy="1026" r="16" fill="white" stroke="#182e49" stroke-width="2"/>
+<circle cx="326" cy="1026" r="9" fill="#182e49" stroke="#182e49" stroke-width="2"/>
+</svg>

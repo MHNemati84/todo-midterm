@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="996" viewBox="0 0 1260 996"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="17.5" y="18" width="135" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="85" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:Cli</text>
+<polyline points="85,74 85,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<rect x="193.0" y="18" width="222" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="304" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:TaskService</text>
+<polyline points="304,74 304,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<rect x="442.5" y="18" width="195" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="540" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:Session</text>
+<polyline points="540,74 540,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<rect x="684.0" y="18" width="220" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="794" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:TaskRepository</text>
+<polyline points="794,74 794,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<rect x="965.0" y="18" width="174" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="1052" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:ListService</text>
+<polyline points="1052,74 1052,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<rect x="1138.0" y="18" width="104" height="56" fill="#eaf2fe" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="1190" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">:Task</text>
+<polyline points="1190,74 1190,968" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<polyline points="85,132 304,132" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="194.5" y="122" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">edit(id, change)</text>
+<polyline points="304,195 540,195" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="422.0" y="185" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">requireUser()</text>
+<polyline points="540,250 304,250" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="422.0" y="240" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">userId</text>
+<polyline points="304,308 794,308" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="549.0" y="298" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">find(id)</text>
+<polyline points="794,362 304,362" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="549.0" y="352" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Optional.of(task)</text>
+<polyline points="304,420 1052,420" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="678.0" y="410" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">requireOwned(task.listId())</text>
+<polyline points="1052,475 304,475" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="678.0" y="465" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">owned list</text>
+<polyline points="304,538 1190,538" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="747.0" y="528" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">edit(change, today)</text>
+<rect x="22" y="568" width="1214" height="381" fill="none" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="22" y="568" width="75" height="38" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="59" y="594" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">alt</text>
+<text x="322" y="595" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[invalid field or completed task]</text>
+<polyline points="1190,651 304,651" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="747.0" y="641" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Rule • unchanged task</text>
+<polyline points="304,696 85,696" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="194.5" y="686" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">Rule</text>
+<polyline points="22,715 1236,715" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5"/>
+<text x="145" y="744" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">[valid change]</text>
+<polyline points="1190,782 304,782" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="747.0" y="772" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">new Task</text>
+<polyline points="304,834 794,834" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="549.0" y="824" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">update(updated)</text>
+<polyline points="794,884 304,884" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="549.0" y="874" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">success</text>
+<polyline points="304,930 85,930" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="194.5" y="920" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700">updated task</text>
+</svg>
