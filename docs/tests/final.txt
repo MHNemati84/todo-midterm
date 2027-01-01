@@ -1,0 +1,16 @@
+PASS  01 Register          6
+PASS  02 Login             4
+PASS  03 Logout            10
+PASS  04 Create list       5
+PASS  05 List summaries    3
+PASS  06 Delete list       5
+PASS  07 Add task          13
+PASS  08 Show tasks        3
+PASS  09 Atomic edit       13
+PASS  10 Change status     5
+PASS  11 Delete task       6
+PASS  12 Overdue           4
+PASS  Ownership            17
+PASS  CLI                  12
+TOTAL PASS: 106
+REPOSITORY PASS: 19

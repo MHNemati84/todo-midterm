@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="920" viewBox="0 0 1190 920"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="10" y="12" width="510" height="178" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="12" width="510" height="54" fill="#eaf2fe" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="265.0" y="32" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«entity»</text>
+<text x="265.0" y="55" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">User</text>
+<text x="23" y="90" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− id: long</text>
+<text x="23" y="115" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− username: String</text>
+<text x="23" y="140" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− password: PasswordHash</text>
+<polyline points="10,152 520,152" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="173" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ matches(raw: String): boolean</text>
+<rect x="665" y="12" width="515" height="178" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="665" y="12" width="515" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="922.5" y="32" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«value»</text>
+<text x="922.5" y="55" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">PasswordHash</text>
+<text x="678" y="90" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− salt: String</text>
+<text x="678" y="115" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− digest: String</text>
+<polyline points="665,127 1180,127" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="678" y="148" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ create(raw: String): PasswordHash</text>
+<text x="678" y="173" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ matches(raw: String): boolean</text>
+<rect x="10" y="290" width="510" height="178" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="290" width="510" height="54" fill="#eaf2fe" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="265.0" y="310" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«entity»</text>
+<text x="265.0" y="333" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">TaskList</text>
+<text x="23" y="368" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− id: long</text>
+<text x="23" y="393" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− ownerId: long</text>
+<text x="23" y="418" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− name: ListName</text>
+<polyline points="10,430 520,430" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="451" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ belongsTo(userId: long): boolean</text>
+<rect x="665" y="290" width="515" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="665" y="290" width="515" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="922.5" y="310" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«value»</text>
+<text x="922.5" y="333" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">ListName</text>
+<text x="678" y="368" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− value: String</text>
+<polyline points="665,380 1180,380" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="678" y="401" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ ListName(value: String)</text>
+<rect x="10" y="570" width="510" height="303" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="570" width="510" height="54" fill="#eaf2fe" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="265.0" y="590" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«entity»</text>
+<text x="265.0" y="613" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Task</text>
+<text x="23" y="648" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− id: long</text>
+<text x="23" y="673" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− listId: long</text>
+<text x="23" y="698" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− title: Title</text>
+<text x="23" y="723" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− priority: Priority</text>
+<text x="23" y="748" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− due: Optional&lt;LocalDate&gt;</text>
+<text x="23" y="773" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− done: boolean</text>
+<polyline points="10,785 520,785" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="806" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ edit(change: Change, today: LocalDate): Task</text>
+<text x="23" y="831" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ changeStatus(target: boolean): Task</text>
+<text x="23" y="856" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ overdue(today: LocalDate): boolean</text>
+<rect x="665" y="495" width="515" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="665" y="495" width="515" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="922.5" y="515" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«value»</text>
+<text x="922.5" y="538" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Title</text>
+<text x="678" y="573" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− value: String</text>
+<polyline points="665,585 1180,585" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="678" y="606" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ Title(value: String)</text>
+<rect x="665" y="663" width="515" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="665" y="663" width="515" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="922.5" y="683" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«enumeration»</text>
+<text x="922.5" y="706" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Priority</text>
+<text x="678" y="741" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− LOW, MEDIUM, HIGH</text>
+<polyline points="665,753 1180,753" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="665" y="808" width="515" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="665" y="808" width="515" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="922.5" y="828" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«value»</text>
+<text x="922.5" y="851" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">LocalDate</text>
+<text x="678" y="886" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− ISO Gregorian date</text>
+<polyline points="665,898 1180,898" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="262,190 262,290" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="282" y="214" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<text x="293" y="278" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">0..*</text>
+<text x="335" y="245.0" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">contains</text>
+<polyline points="262,468 262,570" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="282" y="492" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<text x="293" y="558" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">0..*</text>
+<text x="335" y="524.0" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">contains</text>
+<polyline points="520,95 665,95" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="634" y="86" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<polyline points="520,352 665,352" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="634" y="343" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<polyline points="520,615 665,615" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="634" y="606" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<polyline points="520,727 665,727" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="634" y="718" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">1</text>
+<polyline points="520,857 665,857" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="634" y="848" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">0..1</text>
+</svg>

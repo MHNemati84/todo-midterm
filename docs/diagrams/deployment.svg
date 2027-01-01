@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="645" viewBox="0 0 1170 645"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="14" y="32" width="1115" height="587" fill="#f4f8fc" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<polyline points="14,32 32,16 1147,16 1147,603 1129,619" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="1129,32 1147,16" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="571.5" y="69" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«device»  Local computer • Windows / Linux / macOS</text>
+<rect x="377" y="130" width="688" height="426" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<polyline points="377,130 395,114 1083,114 1083,540 1065,556" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="1065,130 1083,114" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="721.0" y="167" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«executionEnvironment»  JVM 17+</text>
+<rect x="60" y="253" width="218" height="156" fill="white" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="169" y="296" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">«terminal»</text>
+<text x="169" y="340" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700">UTF-8 console</text>
+<text x="169" y="375" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">keyboard / display</text>
+<rect x="430" y="218" width="574" height="142" fill="#eef6fc" stroke="#285ba3" stroke-width="1.7" rx="0"/>
+<text x="717" y="254" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«artifact»  build/classes</text>
+<text x="717" y="294" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">todo.Main → Bootstrap → Cli</text>
+<text x="717" y="330" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">services • domain • repositories</text>
+<polyline points="278,323 430,323" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="353" y="307" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">stdin / out</text>
+<rect x="430" y="428" width="574" height="95" fill="#edf8f5" stroke="#096e67" stroke-width="1.7" rx="0"/>
+<text x="717" y="462" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«memory»  JVM heap</text>
+<text x="717" y="496" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Three LinkedHashMap instances • session</text>
+<polyline points="717,360 717,428" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="827" y="400" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">reads / writes</text>
+</svg>

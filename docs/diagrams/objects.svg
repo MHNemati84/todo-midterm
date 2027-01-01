@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="695" viewBox="0 0 1160 695"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="10" y="14" width="450" height="152" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="235.0" y="44" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">u : User</text>
+<polyline points="188.2,49 281.8,49" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="10,60 460,60" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="29" y="89" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">id = 1</text>
+<text x="29" y="118" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">username = &quot;sara&quot;</text>
+<text x="29" y="147" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">password = hash</text>
+<rect x="695" y="14" width="450" height="123" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="920.0" y="44" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">hash : PasswordHash</text>
+<polyline points="808.85,49 1031.15,49" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="695,60 1145,60" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="714" y="89" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">salt = [redacted]</text>
+<text x="714" y="118" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">digest = [redacted]</text>
+<polyline points="460,85 695,85" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="10" y="250" width="450" height="152" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="235.0" y="280" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">work : TaskList</text>
+<polyline points="147.25,285 322.75,285" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="10,296 460,296" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="29" y="325" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">id = 1</text>
+<text x="29" y="354" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">ownerId = 1</text>
+<text x="29" y="383" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">name = ListName(&quot;Work&quot;)</text>
+<polyline points="232,166 232,250" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="695" y="213" width="450" height="239" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="920.0" y="243" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">first : Task</text>
+<polyline points="849.8,248 990.2,248" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="695,259 1145,259" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="714" y="288" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">id = 1</text>
+<text x="714" y="317" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">listId = 1</text>
+<text x="714" y="346" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">title = Title(&quot;Review&quot;)</text>
+<text x="714" y="375" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">priority = HIGH</text>
+<text x="714" y="404" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = 2028-02-28</text>
+<text x="714" y="433" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">done = false</text>
+<rect x="695" y="450" width="450" height="239" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="920.0" y="480" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">second : Task</text>
+<polyline points="843.95,485 996.05,485" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="695,496 1145,496" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="714" y="525" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">id = 2</text>
+<text x="714" y="554" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">listId = 1</text>
+<text x="714" y="583" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">title = Title(&quot;Send&quot;)</text>
+<text x="714" y="612" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">priority = LOW</text>
+<text x="714" y="641" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = Optional.empty</text>
+<text x="714" y="670" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">done = true</text>
+<polyline points="460,294 695,294" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="460,353 572,353 572,568 695,568" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="10" y="504" width="450" height="152" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="235.0" y="534" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">row : ListService.Summary</text>
+<polyline points="88.75,539 381.25,539" fill="none" stroke="#285ba3" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="10,550 460,550" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="29" y="579" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">id = 1</text>
+<text x="29" y="608" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">name = &quot;Work&quot;</text>
+<text x="29" y="637" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">remaining = 1</text>
+<polyline points="232,504 232,402" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="308" y="459" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«derived»</text>
+</svg>
