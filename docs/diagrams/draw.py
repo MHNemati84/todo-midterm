@@ -53,7 +53,7 @@ for group in range(4):
         for k,(req,action,out) in enumerate([(request,verb,result),(bad,alt,unchanged)]):
             t=y+75+k*135
             c=teal if not k else red
-            txt(1135,t-41,'MAIN' if not k else 'ALTERNATIVE',16,c,True,'end')
+            txt(320,t-9,'MAIN' if not k else 'ALTERNATIVE',15,c,True)
             actor='Guest' if i<2 or (i==2 and k) else 'User'
             role(56,t,actor)
             node(209,t,221,req,c)
@@ -90,7 +90,7 @@ cls(10,570,510,'Task',['id: long','listId: long','title: Title','priority: Prior
 cls(665,495,515,'Title',['value: String'],['Title(value: String)'],'value')
 cls(665,663,515,'Priority',['LOW, MEDIUM, HIGH'],[],'enumeration')
 cls(665,808,515,'LocalDate',['ISO Gregorian date'],[],'value')
-for a,b in [(165,290),(443,570)]:
+for a,b in [(190,290),(468,570)]:
     line([(262,a),(262,b)],None)
     txt(282,a+24,'1')
     txt(293,b-12,'0..*')
@@ -114,7 +114,7 @@ cls(442,225,346,'Session',[],['requireUser(): long'],'interface')
 cls(855,225,365,'AuthService',['users: UserRepository','current: User [0..1]'],['register(name, raw: String): void','login(name, raw: String): void','logout(): void','signedIn(): boolean','requireUser(): long'],'service',16)
 line([(855,272),(788,272)],'tri',True)
 line([(375,386),(855,386)],'open')
-txt(592,374,'auth',16)
+txt(740,374,'auth',16)
 cls(10,598,572,'ListService',['session: Session','lists: ListRepository','tasks: TaskReader'],['create(input: String): TaskList','all(): List<Summary>','delete(id: long): void'],'service')
 cls(656,598,564,'TaskService',['session: Session','lists: ListService','tasks: TaskRepository','clock: Clock'],['add(listId: long, title, priority, due: String): Task','all(listId: long): List<Task>','get(id: long): Task','edit(id: long, change: Change): Task','status(id: long, done: boolean): Task','delete(id: long, confirmed: boolean): boolean','overdue(): List<Overdue>'],'service')
 line([(171,458),(171,598)],'open')
@@ -169,13 +169,13 @@ def component(x,y,w,title,info):
     for i in [17,29]: box(x+w-45,y+i,13,6,'white',ink,0)
     txt(x+w/2,y+31,'«component»',16,teal)
     txt(x+w/2,y+65,title,22,ink,True)
-    txt(x+w/2,y+98,info,17)
+    txt(x+w/2,y+(87 if title=='Repository contracts' else 98),info,17)
 component(10,20,448,'Launch','Main • Bootstrap')
 component(732,20,448,'Presentation','Cli • Cli.Secret')
 component(732,267,448,'Application','AuthService • ListService • TaskService')
 component(10,267,448,'Domain','User • TaskList • Task • value objects')
 component(732,532,448,'Repository contracts','UserRepository • ListRepository')
-txt(956,684,'TaskReader • TaskRepository',17)
+txt(956,647,'TaskReader • TaskRepository',16)
 component(732,787,448,'In-memory adapters','MemoryUsers • MemoryLists • MemoryTasks')
 line([(458,80),(732,80)],'open',True)
 txt(595,64,'creates',17)
@@ -268,6 +268,7 @@ for x,w,name in zip(xs,[135,222,195,220,174,104],[':Cli',':TaskService',':Sessio
 def msg(i,j,y,s,reply=False):
     a,b=xs[i],xs[j]
     line([(a,y),(b,y)],'open' if reply else 'arr',reply)
+    box((a+b)/2-len(s)*5.8,y-27,len(s)*11.6,22,'white','none',0)
     txt((a+b)/2,y-10,s,17,teal if reply else ink,True)
 msg(0,1,132,'edit(id, change)')
 msg(1,2,195,'requireUser()')
@@ -280,10 +281,12 @@ msg(1,5,538,'edit(change, today)')
 box(22,568,1214,381,'none',ink,0)
 box(22,568,75,38,'#e4f5f2',ink,0)
 txt(59,594,'alt',18,ink,True)
+box(120,574,405,27,'white','none')
 txt(322,595,'[invalid field or completed task]',17,red,True)
 msg(5,1,651,'Rule • unchanged task',True)
 msg(1,0,696,'Rule',True)
 line([(22,715),(1236,715)],None,True)
+box(37,723,196,26,'white','none')
 txt(145,744,'[valid change]',17,teal,True)
 msg(5,1,782,'new Task',True)
 msg(1,3,834,'update(updated)')

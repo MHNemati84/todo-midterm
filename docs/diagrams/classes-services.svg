@@ -60,7 +60,7 @@
 <text x="868" y="461" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ requireUser(): long</text>
 <polyline points="855,272 788,272" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
 <polyline points="375,386 855,386" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
-<text x="592" y="374" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">auth</text>
+<text x="740" y="374" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">auth</text>
 <rect x="10" y="598" width="572" height="228" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="10" y="598" width="572" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="296.0" y="618" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«service»</text>

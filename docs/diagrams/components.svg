@@ -38,8 +38,8 @@
 <rect x="1135" y="561" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="956.0" y="563" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
 <text x="956.0" y="597" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Repository contracts</text>
-<text x="956.0" y="630" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">UserRepository • ListRepository</text>
-<text x="956" y="684" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">TaskReader • TaskRepository</text>
+<text x="956.0" y="619" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">UserRepository • ListRepository</text>
+<text x="956" y="647" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">TaskReader • TaskRepository</text>
 <rect x="732" y="787" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1141" y="799" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1135" y="804" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
