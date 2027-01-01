@@ -37,7 +37,7 @@ public final class Acceptance {
     }
 
     private static void pass(String group) {
-        System.out.printf("PASS  %-20s %d%n", group, checks - last);
+        System.out.printf(java.util.Locale.ROOT, "PASS  %-20s %d%n", group, checks - last);
         last = checks;
     }
 
