@@ -10,14 +10,14 @@
 <rect x="413" y="49" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="234.0" y="51" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
 <text x="234.0" y="85" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Launch</text>
-<text x="234.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Main • Bootstrap</text>
+<text x="234.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Main or RtlConsole • Bootstrap</text>
 <rect x="732" y="20" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1141" y="32" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1135" y="37" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1135" y="49" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="956.0" y="51" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
 <text x="956.0" y="85" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Presentation</text>
-<text x="956.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Cli • Cli.Secret</text>
+<text x="956.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Cli • Cli.Secret • Swing (optional)</text>
 <rect x="732" y="267" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1141" y="279" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="1135" y="284" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>

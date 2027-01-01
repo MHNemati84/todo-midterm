@@ -35,22 +35,24 @@
 <text x="698" y="383" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ run(): void throws IOException</text>
 <polyline points="685,318 536,318" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
 <text x="610" y="302" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">uses</text>
-<rect x="10" y="485" width="526" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="485" width="526" height="353" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="10" y="485" width="526" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
-<text x="273.0" y="505" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«entry point»</text>
-<text x="273.0" y="528" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Main</text>
-<polyline points="10,550 536,550" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
-<text x="23" y="571" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ {static} main(args: String[]): void throws IOException</text>
+<text x="273.0" y="505" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«adapter»</text>
+<text x="273.0" y="528" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">RtlConsole</text>
+<text x="23" y="563" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− window: JFrame</text>
+<text x="23" y="588" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− history: JTextArea</text>
+<text x="23" y="613" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− entry: JPasswordField</text>
+<text x="23" y="638" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− send: JButton</text>
+<text x="23" y="663" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− answers: BlockingQueue&lt;String&gt;</text>
+<text x="23" y="688" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− pending: StringWriter</text>
+<text x="23" y="713" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− mask: char</text>
+<polyline points="10,725 536,725" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="746" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ {static} main(args: String[]): void</text>
+<text x="23" y="771" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− submit(): void</text>
+<text x="23" y="796" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− read(secret: boolean): String throws IOException</text>
+<text x="23" y="821" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− run(): void</text>
 <polyline points="536,541 944,541 944,400" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
 <text x="739" y="525" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">creates and runs</text>
-<rect x="10" y="743" width="526" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
-<rect x="10" y="743" width="526" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
-<text x="273.0" y="763" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«factory»</text>
-<text x="273.0" y="786" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Bootstrap</text>
-<polyline points="10,808 536,808" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
-<text x="23" y="829" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ {static} create(clock: Clock): Services</text>
-<polyline points="264,588 264,743" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
-<text x="325" y="670" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">calls</text>
 <rect x="685" y="606" width="525" height="203" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="685" y="606" width="525" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="947.5" y="626" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«RuntimeException»</text>
