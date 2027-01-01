@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1190" height="930" viewBox="0 0 1190 930"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="10" y="20" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="419" y="32" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="413" y="37" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="413" y="49" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="234.0" y="51" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="234.0" y="85" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Launch</text>
+<text x="234.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Main • Bootstrap</text>
+<rect x="732" y="20" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1141" y="32" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="37" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="49" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="956.0" y="51" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="956.0" y="85" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Presentation</text>
+<text x="956.0" y="118" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">Cli • Cli.Secret</text>
+<rect x="732" y="267" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1141" y="279" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="284" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="296" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="956.0" y="298" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="956.0" y="332" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Application</text>
+<text x="956.0" y="365" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">AuthService • ListService • TaskService</text>
+<rect x="10" y="267" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="419" y="279" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="413" y="284" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="413" y="296" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="234.0" y="298" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="234.0" y="332" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Domain</text>
+<text x="234.0" y="365" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">User • TaskList • Task • value objects</text>
+<rect x="732" y="532" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1141" y="544" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="549" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="561" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="956.0" y="563" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="956.0" y="597" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">Repository contracts</text>
+<text x="956.0" y="630" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">UserRepository • ListRepository</text>
+<text x="956" y="684" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">TaskReader • TaskRepository</text>
+<rect x="732" y="787" width="448" height="122" fill="#f3f7fd" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1141" y="799" width="23" height="29" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="804" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="1135" y="816" width="13" height="6" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="956.0" y="818" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">«component»</text>
+<text x="956.0" y="852" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="22" font-weight="700">In-memory adapters</text>
+<text x="956.0" y="885" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">MemoryUsers • MemoryLists • MemoryTasks</text>
+<polyline points="458,80 732,80" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="595" y="64" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">creates</text>
+<polyline points="956,142 956,267" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="1027" y="210" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">calls</text>
+<polyline points="458,127 543,127 543,284 732,284" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="630" y="263" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">wires</text>
+<polyline points="732,342 458,342" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="595" y="329" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">uses</text>
+<polyline points="956,389 956,532" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="1047" y="467" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">depends on</text>
+<polyline points="742,787 742,654" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
+<text x="854" y="739" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">implements</text>
+<polyline points="732,586 237,586 237,389" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="475" y="568" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">uses domain types</text>
+<polyline points="70,142 70,193 3,193 3,846 732,846" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="379" y="827" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">constructs and injects</text>
+</svg>
