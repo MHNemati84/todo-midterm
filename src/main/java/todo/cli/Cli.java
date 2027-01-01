@@ -3,6 +3,7 @@ package todo.cli;
 import java.io.*;
 import todo.model.*;
 import todo.service.*;
+import todo.error.DataAccessException;
 
 public final class Cli {
     @FunctionalInterface

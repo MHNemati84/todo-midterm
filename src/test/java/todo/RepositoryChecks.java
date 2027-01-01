@@ -8,6 +8,7 @@ import todo.model.*;
 import todo.repository.*;
 import todo.repository.memory.*;
 import todo.service.*;
+import todo.error.DataAccessException;
 
 final class RepositoryChecks {
     private int checks;
