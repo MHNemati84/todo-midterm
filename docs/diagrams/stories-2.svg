@@ -5,7 +5,7 @@
 <marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
 </defs>
 <text x="12" y="25" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">04   Create list</text>
-<text x="1135" y="34" fill="#096e67" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">MAIN</text>
+<text x="320" y="66" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">MAIN</text>
 <circle cx="56" cy="80" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,89 56,110 42,125" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,110 70,125" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
@@ -25,7 +25,7 @@
 <text x="767.5" y="91" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">3  trims &amp; checks</text>
 <polyline points="998,129 998,163 56,163 56,153" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
 <text x="610" y="156" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">4  shows outcome to user</text>
-<text x="1135" y="169" fill="#a13938" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">ALTERNATIVE</text>
+<text x="320" y="201" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">ALTERNATIVE</text>
 <circle cx="56" cy="215" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,224 56,245 42,260" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,245 70,260" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
@@ -47,7 +47,7 @@
 <text x="610" y="291" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">4  shows outcome to user</text>
 <polyline points="5,307 1145,307" fill="none" stroke="#bdc9d9" stroke-width="1.65" stroke-dasharray="none"/>
 <text x="12" y="340" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">05   Show lists</text>
-<text x="1135" y="349" fill="#096e67" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">MAIN</text>
+<text x="320" y="381" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">MAIN</text>
 <circle cx="56" cy="395" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,404 56,425 42,440" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,425 70,440" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
@@ -67,7 +67,7 @@
 <text x="767.5" y="406" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">3  counts open</text>
 <polyline points="998,444 998,478 56,478 56,468" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
 <text x="610" y="471" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">4  shows outcome to user</text>
-<text x="1135" y="484" fill="#a13938" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">ALTERNATIVE</text>
+<text x="320" y="516" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">ALTERNATIVE</text>
 <circle cx="56" cy="530" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,539 56,560 42,575" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,560 70,575" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
@@ -89,7 +89,7 @@
 <text x="610" y="606" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">4  shows outcome to user</text>
 <polyline points="5,622 1145,622" fill="none" stroke="#bdc9d9" stroke-width="1.65" stroke-dasharray="none"/>
 <text x="12" y="655" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="700">06   Delete list</text>
-<text x="1135" y="664" fill="#096e67" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">MAIN</text>
+<text x="320" y="696" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">MAIN</text>
 <circle cx="56" cy="710" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,719 56,740 42,755" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,740 70,755" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
@@ -109,7 +109,7 @@
 <text x="767.5" y="721" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">3  checks empty</text>
 <polyline points="998,759 998,793 56,793 56,783" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
 <text x="610" y="786" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">4  shows outcome to user</text>
-<text x="1135" y="799" fill="#a13938" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700">ALTERNATIVE</text>
+<text x="320" y="831" fill="#a13938" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">ALTERNATIVE</text>
 <circle cx="56" cy="845" r="9" fill="white" stroke="#182e49" stroke-width="2"/>
 <polyline points="56,854 56,875 42,890" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="56,875 70,890" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>

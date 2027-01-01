@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="990" viewBox="0 0 1230 990"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="10" y="10" width="365" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="10" width="365" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="192.5" y="30" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«entry point»</text>
+<text x="192.5" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Main</text>
+<polyline points="10,75 375,75" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="96" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ main(args: String[]): void</text>
+<rect x="435" y="10" width="360" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="435" y="10" width="360" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="615.0" y="30" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«factory»</text>
+<text x="615.0" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Bootstrap</text>
+<polyline points="435,75 795,75" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="448" y="96" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ create(clock: Clock): Services</text>
+<rect x="855" y="10" width="365" height="153" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="855" y="10" width="365" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="1037.5" y="30" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«record»</text>
+<text x="1037.5" y="53" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Services</text>
+<text x="868" y="88" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− auth: AuthService</text>
+<text x="868" y="113" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− lists: ListService</text>
+<text x="868" y="138" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− tasks: TaskService</text>
+<polyline points="855,150 1220,150" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="375,58 435,58" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<polyline points="795,58 855,58" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<rect x="10" y="205" width="365" height="253" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="205" width="365" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="192.5" y="225" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«boundary»</text>
+<text x="192.5" y="248" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Cli</text>
+<text x="23" y="283" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− auth: AuthService</text>
+<text x="23" y="308" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− lists: ListService</text>
+<text x="23" y="333" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− tasks: TaskService</text>
+<text x="23" y="358" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− in: BufferedReader</text>
+<text x="23" y="383" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− out: PrintWriter</text>
+<text x="23" y="408" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− secret: Secret</text>
+<polyline points="10,420 375,420" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="441" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ run(): void</text>
+<polyline points="190,113 190,205" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#open)"/>
+<text x="246" y="164" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">creates</text>
+<rect x="442" y="225" width="346" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="442" y="225" width="346" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="615.0" y="245" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«interface»</text>
+<text x="615.0" y="268" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Session</text>
+<polyline points="442,290 788,290" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="455" y="311" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ requireUser(): long</text>
+<rect x="855" y="225" width="365" height="253" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="855" y="225" width="365" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="1037.5" y="245" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«service»</text>
+<text x="1037.5" y="268" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">AuthService</text>
+<text x="868" y="303" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− users: UserRepository</text>
+<text x="868" y="328" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">− current: User [0..1]</text>
+<polyline points="855,340 1220,340" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="868" y="361" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ register(name, raw: String): void</text>
+<text x="868" y="386" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ login(name, raw: String): void</text>
+<text x="868" y="411" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ logout(): void</text>
+<text x="868" y="436" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ signedIn(): boolean</text>
+<text x="868" y="461" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ requireUser(): long</text>
+<polyline points="855,272 788,272" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
+<polyline points="375,386 855,386" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<text x="740" y="374" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">auth</text>
+<rect x="10" y="598" width="572" height="228" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="598" width="572" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="296.0" y="618" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«service»</text>
+<text x="296.0" y="641" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">ListService</text>
+<text x="23" y="676" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− session: Session</text>
+<text x="23" y="701" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− lists: ListRepository</text>
+<text x="23" y="726" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− tasks: TaskReader</text>
+<polyline points="10,738 582,738" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="759" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ create(input: String): TaskList</text>
+<text x="23" y="784" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ all(): List&lt;Summary&gt;</text>
+<text x="23" y="809" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ delete(id: long): void</text>
+<rect x="656" y="598" width="564" height="353" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="656" y="598" width="564" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="938.0" y="618" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«service»</text>
+<text x="938.0" y="641" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">TaskService</text>
+<text x="669" y="676" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− session: Session</text>
+<text x="669" y="701" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− lists: ListService</text>
+<text x="669" y="726" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− tasks: TaskRepository</text>
+<text x="669" y="751" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− clock: Clock</text>
+<polyline points="656,763 1220,763" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="669" y="784" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ add(listId: long, title, priority, due: String): Task</text>
+<text x="669" y="809" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ all(listId: long): List&lt;Task&gt;</text>
+<text x="669" y="834" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ get(id: long): Task</text>
+<text x="669" y="859" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ edit(id: long, change: Change): Task</text>
+<text x="669" y="884" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ status(id: long, done: boolean): Task</text>
+<text x="669" y="909" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ delete(id: long, confirmed: boolean): boolean</text>
+<text x="669" y="934" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ overdue(): List&lt;Overdue&gt;</text>
+<polyline points="171,458 171,598" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<polyline points="350,458 350,550 1010,550 1010,598" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<polyline points="656,715 582,715" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<polyline points="478,598 478,487 590,487 590,328" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<polyline points="745,598 745,485 649,485 649,328" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#open)"/>
+<rect x="10" y="851" width="572" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="851" width="572" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="296.0" y="871" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«record»</text>
+<text x="296.0" y="894" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">Change</text>
+<text x="23" y="929" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− title, priority, due: String [0..1]</text>
+<polyline points="10,941 582,941" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="968" viewBox="0 0 1230 968"><defs>
+<marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="tri" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="white" stroke="#182e49"/></marker>
+<marker id="dia" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 5 L5 1 L10 5 L5 9 Z" fill="#182e49" stroke="#182e49"/></marker>
+<marker id="open" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#182e49"/></marker>
+</defs>
+<rect x="10" y="15" width="577" height="153" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="15" width="577" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="298.5" y="35" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«interface»</text>
+<text x="298.5" y="58" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">UserRepository</text>
+<polyline points="10,80 587,80" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="101" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ nextId(): long</text>
+<text x="23" y="126" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ findByName(username: String): Optional&lt;User&gt;</text>
+<text x="23" y="151" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ insert(user: User): void</text>
+<rect x="650" y="15" width="570" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="650" y="15" width="570" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="935.0" y="35" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«implementation»</text>
+<text x="935.0" y="58" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">MemoryUsers</text>
+<text x="663" y="93" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− users: Map&lt;String, User&gt;</text>
+<text x="663" y="118" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− next: long</text>
+<polyline points="650,130 1220,130" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="10" y="228" width="577" height="203" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="228" width="577" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="298.5" y="248" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«interface»</text>
+<text x="298.5" y="271" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">ListRepository</text>
+<polyline points="10,293 587,293" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="314" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ nextId(): long</text>
+<text x="23" y="339" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ find(id: long): Optional&lt;TaskList&gt;</text>
+<text x="23" y="364" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ byOwner(ownerId: long): List&lt;TaskList&gt;</text>
+<text x="23" y="389" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ insert(list: TaskList): void</text>
+<text x="23" y="414" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ delete(id: long): void</text>
+<rect x="650" y="228" width="570" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="650" y="228" width="570" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="935.0" y="248" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«implementation»</text>
+<text x="935.0" y="271" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">MemoryLists</text>
+<text x="663" y="306" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− lists: Map&lt;Long, TaskList&gt;</text>
+<text x="663" y="331" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− next: long</text>
+<polyline points="650,343 1220,343" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<rect x="10" y="495" width="577" height="103" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="495" width="577" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="298.5" y="515" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«interface»</text>
+<text x="298.5" y="538" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">TaskReader</text>
+<polyline points="10,560 587,560" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="581" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ byList(listId: long): List&lt;Task&gt;</text>
+<rect x="10" y="704" width="577" height="203" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="10" y="704" width="577" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="298.5" y="724" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«interface»</text>
+<text x="298.5" y="747" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">TaskRepository</text>
+<polyline points="10,769 587,769" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="23" y="790" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ nextId(): long</text>
+<text x="23" y="815" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ find(id: long): Optional&lt;Task&gt;</text>
+<text x="23" y="840" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ insert(task: Task): void</text>
+<text x="23" y="865" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ update(task: Task): void</text>
+<text x="23" y="890" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">+ delete(id: long): void</text>
+<rect x="650" y="704" width="570" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="650" y="704" width="570" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="935.0" y="724" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«implementation»</text>
+<text x="935.0" y="747" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">MemoryTasks</text>
+<text x="663" y="782" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− tasks: Map&lt;Long, Task&gt;</text>
+<text x="663" y="807" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">− next: long</text>
+<polyline points="650,819 1220,819" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<polyline points="650,75 587,75" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
+<polyline points="650,290 587,290" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
+<polyline points="650,770 587,770" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="6 5" marker-end="url(#tri)"/>
+<polyline points="298,704 298,598" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none" marker-end="url(#tri)"/>
+<text x="375" y="660" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">extends</text>
+<rect x="650" y="495" width="570" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<rect x="650" y="495" width="570" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
+<text x="935.0" y="515" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«RuntimeException»</text>
+<text x="935.0" y="538" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">DataAccessException</text>
+<polyline points="650,560 1220,560" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
+<text x="663" y="581" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ DataAccessException(detail: String)</text>
+<text x="663" y="606" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ DataAccessException(detail: String, cause: Throwable)</text>
+<text x="615" y="950" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Implementations provide all operations declared by their interfaces.</text>
+</svg>
