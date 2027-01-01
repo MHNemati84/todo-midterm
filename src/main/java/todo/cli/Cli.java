@@ -3,6 +3,7 @@ package todo.cli;
 import java.io.*;
 import todo.model.*;
 import todo.service.*;
+import todo.error.DataAccessException;
 
 public final class Cli {
     @FunctionalInterface
@@ -76,7 +77,7 @@ public final class Cli {
                 var rows = lists.all();
                 if (rows.isEmpty()) out.println("هنوز فهرستی ندارید.");
                 for (var row : rows)
-                    out.printf("#%d | %s | باقی‌مانده = %d%n", row.id(), row.name(), row.remaining());
+                    out.printf(java.util.Locale.ROOT, "#%d | %s | باقی‌مانده = %d%n", row.id(), row.name(), row.remaining());
             }
             case 6 -> {
                 lists.delete(id("فهرست"));
@@ -101,7 +102,7 @@ public final class Cli {
                 out.println("Enter برای حفظ مقدار فعلی. برای حذف مهلت، - بزنید.");
                 String title = optional(read("عنوان"));
                 String priority = optional(read(PRIORITY));
-                String due = optional(read("مهلت میلادی YYYY-MM-DD"));
+                String due = optional(Rule.trim(read("مهلت میلادی YYYY-MM-DD")));
                 show(tasks.edit(id, new Change(title, priority, "-".equals(due) ? "" : due)));
             }
             case 10 -> {
@@ -134,7 +135,7 @@ public final class Cli {
     }
 
     private void show(Task task) {
-        out.printf("#%d | %s | %s | %s | %s%n", task.id(), task.title().value(),
+        out.printf(java.util.Locale.ROOT, "#%d | %s | %s | %s | %s%n", task.id(), task.title().value(),
                 task.priority().label, task.due().map(Object::toString).orElse("بدون مهلت"),
                 task.done() ? "انجام‌شده" : "انجام‌نشده");
     }

@@ -5,6 +5,10 @@ chcp 65001 >nul
 if not exist build\classes mkdir build\classes
 set "target=todo.Main"
 set "sources=src/main/java/todo/Main.java"
+if /I "%~1"=="rtl" (
+  set "target=todo.cli.RtlConsole"
+  set "sources=src/main/java/todo/cli/RtlConsole.java"
+)
 if /I "%~1"=="test" (
   set "target=todo.Acceptance"
   set "sources=src/main/java/todo/Main.java src/test/java/todo/Acceptance.java"

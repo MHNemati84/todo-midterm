@@ -3,7 +3,7 @@ package todo.repository.memory;
 import java.util.*;
 import todo.model.User;
 import todo.repository.UserRepository;
-import todo.service.DataAccessException;
+import todo.error.DataAccessException;
 
 public final class MemoryUsers implements UserRepository {
     private final Map<String, User> users = new LinkedHashMap<>();
