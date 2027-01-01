@@ -202,5 +202,6 @@ public final class Acceptance {
         check(!output.contains(PASS));
         pass("CLI");
         System.out.println("TOTAL PASS: " + checks);
+        new RepositoryChecks().run();
     }
 }
