@@ -67,7 +67,7 @@
 <rect x="650" y="495" width="570" height="128" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <rect x="650" y="495" width="570" height="54" fill="#e4f5f2" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="935.0" y="515" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">«RuntimeException»</text>
-<text x="935.0" y="538" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">DataAccessException</text>
+<text x="935.0" y="538" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">todo.error.DataAccessException</text>
 <polyline points="650,560 1220,560" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <text x="663" y="581" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ DataAccessException(detail: String)</text>
 <text x="663" y="606" fill="#285ba3" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ DataAccessException(detail: String, cause: Throwable)</text>

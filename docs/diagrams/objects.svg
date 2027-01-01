@@ -34,7 +34,7 @@
 <text x="714" y="317" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">listId = 1</text>
 <text x="714" y="346" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">title = Title(&quot;Review&quot;)</text>
 <text x="714" y="375" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">priority = HIGH</text>
-<text x="714" y="404" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = 2028-02-28</text>
+<text x="714" y="404" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = Optional.of(2028-02-28)</text>
 <text x="714" y="433" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">done = false</text>
 <rect x="695" y="450" width="450" height="239" fill="white" stroke="#182e49" stroke-width="1.7" rx="0"/>
 <text x="920.0" y="480" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">second : Task</text>
@@ -44,7 +44,7 @@
 <text x="714" y="554" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">listId = 1</text>
 <text x="714" y="583" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">title = Title(&quot;Send&quot;)</text>
 <text x="714" y="612" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">priority = LOW</text>
-<text x="714" y="641" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = Optional.empty</text>
+<text x="714" y="641" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">due = Optional.empty()</text>
 <text x="714" y="670" fill="#182e49" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">done = true</text>
 <polyline points="460,294 695,294" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <polyline points="460,353 572,353 572,568 695,568" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>

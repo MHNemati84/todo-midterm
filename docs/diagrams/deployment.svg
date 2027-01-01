@@ -13,15 +13,15 @@
 <polyline points="1065,130 1083,114" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
 <text x="721.0" y="167" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«executionEnvironment»  JVM 17+</text>
 <rect x="60" y="253" width="218" height="156" fill="white" stroke="#285ba3" stroke-width="1.7" rx="0"/>
-<text x="169" y="296" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">«terminal»</text>
+<text x="169" y="296" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">«user input»</text>
 <text x="169" y="340" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700">UTF-8 console</text>
 <text x="169" y="375" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">keyboard / display</text>
 <rect x="430" y="218" width="574" height="142" fill="#eef6fc" stroke="#285ba3" stroke-width="1.7" rx="0"/>
 <text x="717" y="254" fill="#285ba3" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«artifact»  build/classes</text>
-<text x="717" y="294" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">todo.Main → Bootstrap → Cli</text>
+<text x="717" y="294" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400">Main • Bootstrap • Cli</text>
 <text x="717" y="330" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">services • domain • repositories</text>
 <polyline points="278,323 430,323" fill="none" stroke="#182e49" stroke-width="1.65" stroke-dasharray="none"/>
-<text x="353" y="307" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">stdin / out</text>
+<text x="353" y="307" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400">local I/O</text>
 <rect x="430" y="428" width="574" height="95" fill="#edf8f5" stroke="#096e67" stroke-width="1.7" rx="0"/>
 <text x="717" y="462" fill="#096e67" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="700">«memory»  JVM heap</text>
 <text x="717" y="496" fill="#182e49" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Three LinkedHashMap instances • session</text>
