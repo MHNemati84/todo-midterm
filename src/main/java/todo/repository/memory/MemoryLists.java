@@ -3,7 +3,7 @@ package todo.repository.memory;
 import java.util.*;
 import todo.model.TaskList;
 import todo.repository.ListRepository;
-import todo.service.DataAccessException;
+import todo.error.DataAccessException;
 
 public final class MemoryLists implements ListRepository {
     private final Map<Long, TaskList> lists = new LinkedHashMap<>();

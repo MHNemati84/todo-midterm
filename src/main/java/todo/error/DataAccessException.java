@@ -1,4 +1,4 @@
-package todo.service;
+package todo.error;
 
 /** A storage failure, distinct from an absent result or a domain rejection. */
 public final class DataAccessException extends RuntimeException {

@@ -4,6 +4,7 @@ cd "$(dirname "$0")"
 mkdir -p build/classes
 find src/main/java -name '*.java' > build/sources.txt
 target=todo.Main
+if [ "${1:-}" = rtl ]; then target=todo.cli.RtlConsole; fi
 if [ "${1:-}" = test ]; then
     find src/test/java -name '*.java' >> build/sources.txt
     target=todo.Acceptance

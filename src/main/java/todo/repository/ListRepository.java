@@ -2,7 +2,7 @@ package todo.repository;
 
 import java.util.*;
 import todo.model.TaskList;
-import todo.service.DataAccessException;
+import todo.error.DataAccessException;
 
 /** Single-threaded store. Failed writes leave the store unchanged. */
 public interface ListRepository {
